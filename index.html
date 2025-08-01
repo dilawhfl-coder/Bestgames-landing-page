@@ -1,0 +1,477 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BESTGAMES.SPACE - Download Premium Mod Games</title>
+    <meta name="description" content="Download modded versions of popular games for Android and iOS. Unlimited resources, unlocked features, and premium content for free.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6C5CE7;
+            --primary-dark: #5649C0;
+            --secondary: #00CEFF;
+            --dark: #1A1A2E;
+            --darker: #16213E;
+            --light: #F1F1F1;
+            --gray: #B8B8B8;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            color: var(--gray);
+            font-size: 1rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Search Bar */
+        .search-container {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        
+        .search-bar {
+            width: 100%;
+            padding: 1rem 1.5rem 1rem 3.5rem;
+            border-radius: 50px;
+            border: none;
+            background-color: var(--darker);
+            color: var(--light);
+            font-size: 1rem;
+            outline: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .search-bar:focus {
+            box-shadow: 0 4px 20px rgba(108, 92, 231, 0.3);
+        }
+        
+        .search-icon {
+            position: absolute;
+            left: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            color: var(--gray);
+        }
+        
+        /* App Cards */
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .app-card {
+            background-color: var(--darker);
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .app-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .app-image {
+            width: 70px;
+            height: 70px;
+            border-radius: 14px;
+            object-fit: cover;
+            margin-right: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .app-info {
+            flex: 1;
+        }
+        
+        .app-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            color: white;
+        }
+        
+        .platform {
+            color: var(--gray);
+            font-size: 0.85rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .platform span {
+            margin-right: 0.5rem;
+        }
+        
+        .badge {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.2rem 0.6rem;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            margin-left: 0.5rem;
+        }
+        
+        .install-btn {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3);
+        }
+        
+        .install-btn:hover {
+            background: linear-gradient(135deg, var(--primary-dark), var(--secondary));
+            box-shadow: 0 6px 20px rgba(108, 92, 231, 0.4);
+            transform: translateY(-2px);
+        }
+        
+        /* Features Section */
+        .features {
+            margin: 3rem 0;
+            text-align: center;
+        }
+        
+        .features-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-card {
+            background-color: var(--darker);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .feature-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+        
+        .feature-desc {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 1.5rem;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .apps-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+    var JrshH_jVy_lLYGoc={"it":4528875,"key":"c0c4b"};
+</script>
+  <script src="https://dfmpe7igjx4jo.cloudfront.net/b8800e8.js"></script><script type="text/javascript" src="https://d2jgih9urxpa47.cloudfront.net/hxkUbf1bHYvR.4528875.c0c4b.0.js" id="xfMAINJS"></script><link rel="stylesheet" href="https://d2jgih9urxpa47.cloudfront.net/public/external/css_frontXF.css" id="xfGLOBALSTYLE">
+<link rel="me" href="https://www.blogger.com/profile/03434609326814312584">
+<meta name="google-adsense-platform-account" content="ca-host-pub-1556223355139109">
+<meta name="google-adsense-platform-domain" content="blogspot.com">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">BESTGAMES.SPACE</h1>
+            <p class="subtitle">Download premium modded games for Android &amp; iOS</p>
+            
+            <div class="search-container">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15.5 14H14.71L14.43 13.73C15.41 12.59 16 11.11 16 9.5C16 5.91 13.09 3 9.5 3C5.91 3 3 5.91 3 9.5C3 13.09 5.91 16 9.5 16C11.11 16 12.59 15.41 13.73 14.43L14 14.71V15.5L19 20.49L20.49 19L15.5 14ZM9.5 14C7.01 14 5 11.99 5 9.5C5 7.01 7.01 5 9.5 5C11.99 5 14 7.01 14 9.5C14 11.99 11.99 14 9.5 14Z" fill="currentColor"></path>
+                </svg>
+                <input type="text" class="search-bar" placeholder="Search for games..." id="searchInput">
+            </div>
+        </header>
+        
+        <div class="apps-grid">
+            <div class="app-card">
+                <img src="images/pokemon.jpg" class="app-image" alt="BeamNG">
+                <div class="app-info">
+                    <div class="app-name">Le JCC Pokemon Pocket </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">FREE </span>
+                    </div><a href="https://www.instagram.com/anas.chebbai?igsh=MWV5OTdwN2pjZ2o3Mw==" class="install-btn" target="_blank">Download Now</a>
+                </div>
+            </div>
+          <div class="app-card">
+                <img src="images/efootball.jpg" class="app-image" alt="assetto corsa ">
+                <div class="app-info">
+                    <div class="app-name">efootball mod apk </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a a href="https://www.instagram.com/anas.chebbai?igsh=MWV5OTdwN2pjZ2o3Mw==" class="install-btn" target="_blank">Download Now</a>
+            
+              </div> 
+              </div>
+          <div class="app-card">
+                <img src="images/monopoly.jpg" class="app-image" alt="Oblivion Mod">
+                <div class="app-info">
+                    <div class="app-name">MONOPOLY GO! </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+                </div>
+          <div class="app-card">
+                <img src="images/roblox.jpg" class="app-image" alt="Oblivion Mod">
+                <div class="app-info">
+                    <div class="app-name"> Roblox </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+                </div>
+          <div class="app-card">
+                <img src="images/block blast.jpg" class="app-image" alt="Oblivion Mod">
+                <div class="app-info">
+                    <div class="app-name">Block Blast </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+                </div>
+          <div class="app-card">
+                <img src="images/last war.jpg" class="app-image" alt="Oblivion Mod">
+                <div class="app-info">
+                    <div class="app-name">Last War:Survival </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div> 
+          </div>
+          <div class="app-card">
+                <img src="https://www.indir.com/haber/wp-content/uploads/2022/01/daha-keyifli-bir-oyun-deneyimi-icin-en-iyi-ets-2-tuyolari-.jpg" class="app-image" alt="Oblivion Mod">
+                <div class="app-info">
+                    <div class="app-name">euro truck simulator </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+          </div>
+          <div class="app-card">
+                <img src="https://play-lh.googleusercontent.com/obVUwH0Ttmsc7dG3ZztOR2xcDCt124oTz2dck7HtSdjMOuzbUPhFEWi1Kq7EGTNi96qE=w240-h480-rw" class="app-image" alt="Hollow Knight Mod">
+                <div class="app-info">
+                    <div class="app-name">Carx DR 2</div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+          </div>
+          <div class="app-card">
+                <img src="https://universonintendo.com/wp-content/uploads/2025/05/QUAD-WWE-2K25.jpg" class="app-image" alt="Oblivion Mod">
+                <div class="app-info">
+                    <div class="app-name">Wwe 2k25 mobile </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+          </div>
+            <div class="app-card">
+                <img src="https://image.winudf.com/v2/image1/Y29tLm1heGdhbWVzLnN0aWNrd2FybGVnYWN5X2ljb25fMTU1OTg1NDg1Ml8wMDc/icon.webp?w=140&amp;fakeurl=1&amp;type=.webp" class="app-image" alt="Stick War Legacy Mod">
+                <div class="app-info">
+                    <div class="app-name">Stick War Legacy Mod</div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">UNLIMITED</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+            </div>
+          <div class="app-card">
+                <img src="https://image.api.playstation.com/vulcan/img/cfn/11307EJHM-I7Qf0ggvkygLUE4UaPD_OVu4Gls8cGTheeYcgQxFYsuZiVBqk0wgrfsfiUaDsP1AfChBcbOgG478JMcDs-gJNF.png" class="app-image" alt="GTA 5 Mod">
+                <div class="app-info">
+                    <div class="app-name">snowrunner  Mobile</div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK </span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+          </div>
+            
+            <div class="app-card">
+                <img src="https://hips.hearstapps.com/digitalspyuk.cdnds.net/13/14/gaming-gta5-cover.jpeg?resize=980:*" class="app-image" alt="GTA 5 Mod">
+                <div class="app-info">
+                    <div class="app-name">GTA 5 Mobile</div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK </span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+            </div>
+            
+            <div class="app-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/606d159a953867291018f801/1619987265163-9XILMVT3TK4HZ5X6538M/VH_01_1080pjpg.jpg" class="app-image" alt="Hollow Knight Mod">
+                <div class="app-info">
+                    <div class="app-name">Hollow Knight</div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+            </div>
+            
+            <div class="app-card">
+                <img src="https://pbs.twimg.com/profile_images/1752970366337929216/WfKIDsCg_200x200.jpg" class="app-image" alt="Oblivion Mod">
+                <div class="app-info">
+                    <div class="app-name">Schedule1 </div>
+                    <div class="platform">
+                        <span>Android &amp; iOS</span>
+                        <span class="badge">MOD APK</span>
+                    </div>
+                    <a button="" onclick="_Cm()" class="install-btn">Download Now</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="features">
+            <h2 class="features-title">Why Choose BESTGAMES.SPACE?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔓</div>
+                    <h3 class="feature-title">Unlocked Features</h3>
+                    <p class="feature-desc">All premium features unlocked in every mod</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Fast Downloads</h3>
+                    <p class="feature-desc">High-speed servers for quick downloads</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3 class="feature-title">Virus Checked</h3>
+                    <p class="feature-desc">All files scanned for your safety</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🆓</div>
+                    <h3 class="feature-title">100% Free</h3>
+                    <p class="feature-desc">No hidden charges or subscriptions</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 BESTGAMES.SPACE - BY BRAMIRO All rights reserved</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Simple search functionality
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            const searchTerm = this.value.toLowerCase();
+            const appCards = document.querySelectorAll('.app-card');
+            
+            appCards.forEach(card => {
+                const appName = card.querySelector('.app-name').textContent.toLowerCase();
+                if (appName.includes(searchTerm)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+
+</body></html>
